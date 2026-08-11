@@ -1,0 +1,2 @@
+
+check `/opt/dev/.git`

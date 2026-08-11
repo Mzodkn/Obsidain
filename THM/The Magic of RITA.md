@@ -1,0 +1,1 @@
+Real intelligence Threat Analysis (RITA) Framework to detect Command and control `C2` 
