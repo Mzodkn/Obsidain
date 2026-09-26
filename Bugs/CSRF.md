@@ -43,6 +43,7 @@ Default browsers defense mechanism for  most modern sites. 3 values:
 `verify the token but not if its belong to a user` 
 - Try it on another user 
 ### CRLF injection to plant your own cookie (token fixation)
+as we cant change the content type : we will make the body locks like json.
 To make it work we need input parameter can be reflect in the cookie response  like `LastSearchTerm` for cashing the search
 
 ![[Pasted image 20260808174106.png]]

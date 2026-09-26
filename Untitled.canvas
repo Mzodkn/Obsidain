@@ -1,0 +1,32 @@
+{
+	"nodes":[
+		{"id":"811e6280284eb7d7","type":"group","x":200,"y":-480,"width":290,"height":382,"label":"secops"},
+		{"id":"784849ccccb100ca","type":"text","text":"MS|SOC","x":-120,"y":120,"width":250,"height":60},
+		{"id":"9994992444afdfc0","type":"text","text":"Cisco ","x":-500,"y":-340,"width":200,"height":50},
+		{"id":"166c891160ff3c79","type":"text","text":"Reverse analysis","x":-500,"y":-260,"width":200,"height":60},
+		{"id":"cfe22bc66447495b","type":"text","text":"acive directory ","x":-500,"y":-440,"width":200,"height":60},
+		{"id":"002f32f0b50db805","type":"text","text":"start hunting","x":320,"y":-42,"width":250,"height":60},
+		{"id":"dc6eaa359def22a2","type":"text","text":"Mobiles H","x":225,"y":120,"width":250,"height":60},
+		{"id":"2c9de3057689fcfd","type":"text","text":"Web ","x":-120,"y":-290,"width":250,"height":60},
+		{"id":"1278c67e6a7b371f","type":"text","text":"web\n","x":220,"y":-460,"width":250,"height":50},
+		{"id":"986230d02b934e67","type":"text","text":"active directory","x":220,"y":-370,"width":250,"height":60},
+		{"id":"4ba1cb9196a8831a","type":"text","text":"blue team","x":220,"y":-268,"width":250,"height":60},
+		{"id":"06fb40a801bf5b45","type":"text","text":"phihing","x":220,"y":-178,"width":250,"height":60},
+		{"id":"70e024064541ab7e","type":"text","text":"CEH|CPENT","x":-120,"y":-72,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"5a778e000ac6c2d8","fromNode":"9994992444afdfc0","fromSide":"right","toNode":"70e024064541ab7e","toSide":"left"},
+		{"id":"078edacaba2d4327","fromNode":"cfe22bc66447495b","fromSide":"bottom","toNode":"9994992444afdfc0","toSide":"top"},
+		{"id":"9eeedfa8ded37721","fromNode":"2c9de3057689fcfd","fromSide":"bottom","toNode":"70e024064541ab7e","toSide":"top"},
+		{"id":"2808fe49df2ffe8a","fromNode":"2c9de3057689fcfd","fromSide":"bottom","toNode":"70e024064541ab7e","toSide":"top"},
+		{"id":"1335aca21f3f89c5","fromNode":"2c9de3057689fcfd","fromSide":"bottom","toNode":"002f32f0b50db805","toSide":"top"},
+		{"id":"f4caf65277fc7dac","fromNode":"166c891160ff3c79","fromSide":"right","toNode":"70e024064541ab7e","toSide":"left"},
+		{"id":"efce0563389f1847","fromNode":"70e024064541ab7e","fromSide":"bottom","toNode":"784849ccccb100ca","toSide":"top"},
+		{"id":"6ed9faafaa15df34","fromNode":"002f32f0b50db805","fromSide":"bottom","toNode":"dc6eaa359def22a2","toSide":"right"},
+		{"id":"34869f567a55b5b1","fromNode":"1278c67e6a7b371f","fromSide":"bottom","toNode":"70e024064541ab7e","toSide":"right"},
+		{"id":"cd7292ae3136bcc6","fromNode":"1278c67e6a7b371f","fromSide":"bottom","toNode":"002f32f0b50db805","toSide":"top"},
+		{"id":"781dbfd7712ae15e","fromNode":"986230d02b934e67","fromSide":"left","toNode":"70e024064541ab7e","toSide":"right"},
+		{"id":"b05e69d497f7801d","fromNode":"4ba1cb9196a8831a","fromSide":"left","toNode":"784849ccccb100ca","toSide":"right"},
+		{"id":"62b45a5eb71ad1d1","fromNode":"9994992444afdfc0","fromSide":"right","toNode":"986230d02b934e67","toSide":"left"}
+	]
+}

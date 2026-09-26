@@ -1,4 +1,7 @@
 The most common special 
+this console trick is so freaking goood
+
+
 `< > ' " { } ;`
 Secure and HttpOnly. Interesting 
 Javascript can handle : Hex & Unicode
