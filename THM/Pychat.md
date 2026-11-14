@@ -1,4 +1,4 @@
-heloo guys i am moaz yasir a beginer and this my first write up for an easy THM room and how i couldn't solve it 
+this my first write up for an easy THM room and how i couldn't solve it 
 i hope you find it help full and remember to avoide my mistakes.
 obviously i start scaning with nmap
 `nmap IP` just real quaick scan `remeber to scna all the port at some point`

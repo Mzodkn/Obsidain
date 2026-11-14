@@ -7,10 +7,12 @@ when doing analysis to an operating system like Linux we cant trust  of any comm
 	if i run `ls` the poisoned tool will not show all the files 
 	the solution  is to use the tools through  mount USB Linux 
 1. the environment 
- ```shell-session
+```shell-session
    inv@thm~$ export PATH=/mnt/usb/bin:/mnt/usb/sbin
    inv@thm~$ export LD_LIBRARY_PATH=/mnt/usb/lib:/mnt/usb/lib64
-   ```
+```
+   
+
    to find clues first we open some files like upload file and we grep unwanted formates  .jpg  with `grep -v "jpg"` 
    after we find the malicious file `phtml` lets see HTTP the logs to see who created it
 ## Ownership and Permissions

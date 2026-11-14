@@ -27,10 +27,10 @@ Default browsers defense mechanism for  most modern sites. 3 values:
 <img src="https://website.com/email/change?email=ahmed@.com" />
 
 
-<form action="https://website.com/email/change" method="POST"> 
+`<form action="https://website.com/email/change" method="POST"> 
 	<input type="hidden" name="email" value="pwned@evil-user.net" />
 </form> 
-<script> document.forms[0].submit();</script>
+<script> document.forms[0].submit();</script>`
 
 
 <!--add this to Delete the Referrer header-->
@@ -43,8 +43,8 @@ Default browsers defense mechanism for  most modern sites. 3 values:
 `verify the token but not if its belong to a user` 
 - Try it on another user 
 ### CRLF injection to plant your own cookie (token fixation)
-as we cant change the content type : we will make the body locks like json.
-To make it work we need input parameter can be reflect in the cookie response  like `LastSearchTerm` for cashing the search
+We need input parameter can be reflect in the cookie response  section like `LastSearchTerm` :
+
 
 ![[Pasted image 20260808174106.png]]
 
@@ -86,7 +86,7 @@ Other override params to try: `X-HTTP-Method-Override` header, `_method`, `metho
 3. add parameters - if it works its CSRF
 ****
 ### CSRF Chained with XSS
-If you have XSS anywhere on the same origin, CSRF tokens are irrelevant or useless
+If you have XSS anywhere on the same origin **`ys.com NOT mz.ys.com`**, CSRF tokens are irrelevant or useless
 another cool techniques 
 ```html
 <!--The form-->
@@ -136,7 +136,7 @@ Plain HTML cant set custom headers like `Content-Type: application/json` , becau
     - Reuse a token from another session/user — does it work?
     - Reuse the _same_ token twice — is it single-use or not?
     - Swap GET/POST — does the token check get skipped on one method?
-3. Check the cookie's `SameSite` attribute (DevTools → Application → Cookies). Strict / Lax / None / not set (defaults vary by browser)?
+3. Check the cookie's `SameSite` attribute (DevTools → Application → Cookies). Strict / Lax / None / not set (defaults)?
 4. If Lax: can you get a GET-based version of the action to work? Try method override params (`_method`, `X-HTTP-Method-Override`).
 5. If Strict: is there an open redirect or internal redirect that lands on the sensitive GET endpoint?
 6. Check Origin/Referer validation — present? strict match or substring match? what happens if headers are stripped?

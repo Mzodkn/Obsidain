@@ -1,9 +1,12 @@
+
+تسريب ملفات التوثيق مثل `swagger.json` أو مسارات `GraphQL` غير المحمية، واكتشاف نقاط نهاية (Endpoints) مخفية داخل ملفات JavaScript في طرف العميل.
 ## API recon
 identify API endpoints
 see documentation API 
 scan to crawl the API
 
-
+seclist 
+assetsnote
  
 ###  Identifying API endpoints
  Changing the  `Content-Type`: 

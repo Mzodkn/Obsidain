@@ -44,3 +44,13 @@ smtb-user-enum -m VRFY -U rockyou.txt -t 1.1.1.1 -w 20
 ```
  We can do this manually, over a telnet. But MSFconsole is better "_smtp_enum_" 
 #### **Alternatives** ways 
+
+
+110
+
+```
+
+nmap -p 110 --script=pop3-capabilities,pop3-ntlm-info,banner
+
+
+```

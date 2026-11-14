@@ -10,4 +10,4 @@
 - Nikto [[]]
 ## Exploiting Web-based Vulnerabilities
 - **Admin Consoles** [[admin pages]]
-- **XSS**[[XSS|XSS]]
+- **XSS**[[Bugs/scripts/Xss/XSS|XSS]]
